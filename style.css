@@ -1,0 +1,96 @@
+/*Definimos colores base a usar*/
+:root{
+    --cian--:  hsl(184, 75%, 54%);
+    --blanco--: hsl(0, 0%, 100%);
+    --gris700--: hsl(0, 0%, 20%);
+    --gris800--:  hsl(0, 0%, 12%);
+    --gris900--:  hsl(0, 0%, 8%)
+}
+/*Definimos que el navegador no deje margenes o paddings raros*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*Damos el estilo al fondo y definimos el tipo de texto usado en la pagina*/
+body{
+    background-color: var(--gris900--);
+    align-items: center;
+    justify-content: center; 
+    width: 100%;
+    height: 100%;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+/*Marcamos la section para armar la card*/
+.container{
+    height: 39rem;
+    width: 40%;
+    background-color: var(--gris700--);
+    color: beige;
+    position: relative;
+    display: flex; /*Activamos la flexbox*/
+    flex-direction: column; /*Definimos la direccion del flexbox*/
+    margin: 0 auto ;
+    margin-top: 1rem;
+    padding: 0 auto;
+    border-radius: 1%;
+    align-items: center;
+}
+.container h2{
+    color: var(--blanco--);
+    font-size: 30px;
+}
+.container h4{
+    color: var(--cian--);
+    font-size: 20px;
+}
+.container p{
+    margin-top: 15px;
+    font-size: 14px;
+}
+/*Aqui acomodamos la foto*/
+.photo{
+    width: 169px;
+    height: 169px;
+    margin-top: 12px;
+    border-radius: 100%;
+    border: 3px solid var(--cian--);
+    overflow: hidden;       /*  recorta lo que se salga */
+    display: flex;          /* centra la imagen */
+}
+.photo img{
+    object-fit: cover;
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+}
+/*Marcamos las cajas con los links de las redes*/
+.redes{
+    background-color: var(--gris800--);
+    display: flex;
+    flex-direction: column;
+    padding: 0 auto;
+    width: 75%;
+    height: 5rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+    margin-bottom: 3px;
+    border-radius: 1rem;
+    box-shadow: 2px 2px  var(--cian--);
+    transition: transform 0.7s ;
+}
+.redes a{
+    margin: 0 auto;
+    color: var(--blanco--);
+    text-decoration: none;
+    transition: transform 0.3s ;
+}
+.redes:hover{
+    background-color: var(--gris900--);
+    transform:  scale(1.2);
+}
+.redes a:hover{
+    color: var(--cian--);
+}
