@@ -24,16 +24,16 @@ body{
 }
 /*Marcamos la section para armar la card*/
 .container{
-    height: 39rem;
-    width: 40%;
+    height: 40rem;
+    width: 25%;
     background-color: var(--gris700--);
     color: beige;
     position: relative;
     display: flex; /*Activamos la flexbox*/
     flex-direction: column; /*Definimos la direccion del flexbox*/
     margin: 0 auto ;
-    margin-top: 1rem;
-    padding: 0 auto;
+    margin-top: 9rem;
+    padding: 20px ;
     border-radius: 1%;
     align-items: center;
 }
